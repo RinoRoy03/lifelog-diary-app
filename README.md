@@ -56,4 +56,16 @@ This project combines **Full-Stack Development + Generative AI** to create a sma
 ---
 
 ## 📂 Project Structure
+Diary/
+│
+├── Diary/ # Django project config
+├── web/ # Main app (models, views, urls)
+├── templates/ # HTML templates
+├── static/ # CSS/JS files
+├── media/ # User uploads (ignored in git)
+├── manage.py
+├── requirements.txt
+└── README.md
 
+## 👨‍💻 Author
+Rino Roy
